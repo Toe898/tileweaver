@@ -1,0 +1,6 @@
+{
+  "name": "TileWeaver AI",
+  "description": "Google Gemini AI 와 절차적 합성 기술을 활용해 유니티 2D 오토타일(Rule Tiles) 세트를 즉시 생성, 미리보기 및 패키징 다운로드하는 전문 디자이너 수트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
